@@ -1,0 +1,20 @@
+# Fichiers contenant des informations sensibles
+/.env
+/.env.*
+!/.env.example
+
+/app/.env
+/app/.env.*
+!/app/.env.example
+
+# Dépendances et fichiers générés
+/app/vendor/
+/app/var/
+
+# Editeurs
+/.idea/
+/.vscode/
+
+# Fichiers système
+.DS_Store
+Thumbs.db

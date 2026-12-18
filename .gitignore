@@ -1,0 +1,18 @@
+﻿# Docker environment file: contains passwords
+/.env
+
+# Symfony local environment overrides
+/app/.env.local
+/app/.env.*.local
+
+# Generated files
+/app/vendor/
+/app/var/
+
+# IDE settings
+/.vscode/
+/.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
